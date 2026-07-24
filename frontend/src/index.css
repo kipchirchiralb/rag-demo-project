@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #0d1117;
+  --panel: #151b23;
+  --panel-border: #262e38;
+  --text: #e6edf3;
+  --muted: #8891a0;
+  --retrieve: #4fd1c5;
+  --generate: #f0b429;
+  --danger: #e5534b;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(79, 209, 197, 0.06), transparent 40%),
+    radial-gradient(circle at 85% 30%, rgba(240, 180, 41, 0.05), transparent 45%);
+  color: var(--text);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  margin: 0;
+}
+
+button {
+  font-family: var(--font-mono);
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+textarea, input {
+  font-family: var(--font-mono);
+}
+
+::selection {
+  background: rgba(79, 209, 197, 0.35);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--retrieve);
+  outline-offset: 2px;
+}
